@@ -1,0 +1,33 @@
+# Directorios de compilación
+[Bb]in/
+[Oo]bj/
+
+# Paquetes y Caches de NuGet
+*.nuget.cache
+packages/
+# Directorio global de paquetes de NuGet (si está en la raíz)
+.nuget/
+
+# Caches de Visual Studio (IDE)
+.vs/
+*.suo
+*.user
+*.userprefs
+
+# Caches de VS Code (si usas VS Code)
+.vscode/
+
+# Configuración de ejecución local (puertos, etc.)
+# Siempre se recomienda ignorar este archivo
+Properties/launchSettings.json
+
+# Caches de Restauración de .NET
+**/project.lock.json
+**/project.fragment.lock.json
+
+# Caches y dependencias de Front-end (si usas Blazor, React, Vue, etc.)
+**/node_modules/
+
+# Archivos del sistema
+**/.DS_Store
+**/*~
